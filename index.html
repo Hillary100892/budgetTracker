@@ -262,20 +262,25 @@
 
         function showHome() {
             const userName = users[currentUser].name;
-            document.getElementById('dashboard-title').innerHTML = `Welcome to your budget Tracker , <span class="welcome-user">${userName}</span>!`;
+            document.getElementById('dashboard-title').innerHTML = `Welcome to your budget Tracker, <span class="welcome-user">${userName}</span>!`;
             document.getElementById('dashboard-content').innerHTML = `
             
-                <p style="color: #666; line-height: 1.8; ">Manage your finances effectively with our Money Planner. Track your income, expenses, and view your transaction history all in one place.</p>
-                <p style="color: #666; line-height: 1.8; "Simple Budget Tips 💰 
-                Know your income – Calculate how much money you get each month.
-                Track expenses – Write down everything you spend on (food, bills, transport).
-                Use the 50/30/20 rule 
-                50% Needs (rent, food, bills)
-                30% Wants (shopping, entertainment)
-                20% Savings
-                Save first – Put money into savings before spending.
-                Review monthly – Check your budget and adjust if needed.
-                </p>
+              <b>  <p style="color: #9aba48; line-height: 1.8; "> A budget isn't a restriction; it's a permission slip to spend Manage your finances effectively with our Money Planner. Track your income, expenses, and view your transaction history all in one place.</p></b>
+                <br>
+                <p style="color: #9aba48; line-height: 1.8; text-align:center;"> Tips to budget your money </p>
+                 <b><p style="color: #9aba48; line-height: 1.8; text-align:center;">The Strategy</p><b>
+                 <p style="color: #9aba48; line-height: 1.8; text-align:left;"> - The 50/30/20 Rule: Allocate 50% to needs, 30% to wants, and 20% to savings/debt.
+                 <br>
+                 - Pay Yourself First: Automate a transfer to savings the moment you get paid.
+                 <br>
+                 - The 48-Hour Rule: Wait two days before any "impulse" purchase to see if you still want it.
+                 <br>
+                 - Audit Subscriptions: If you haven't used it in 30 days, cancel it.
+                 <br>
+                 - Track Everything: Use an app or a simple note on your phone for one week to find your "spending leaks."
+                 <br>
+                 - Meal Prep: Small, daily food purchases are usually the biggest budget killers. </p>
+
                 `;
            
         }
@@ -419,5 +424,4 @@ Delete Record
 }
     </script>
 </body>
-
 </html>
