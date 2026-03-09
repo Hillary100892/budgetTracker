@@ -205,10 +205,10 @@
             <div class="nav">
                 <a href="#" id="home-link">Home</a>
                 <a href="#" id="budget-link">Budget</a>
-                <a href="#" id="history-link">History</a>
+                <a href="#" id="history-link">Transaction</a>
                 <a href="#" id="logout-btn">Logout</a>
             </div>
-            <h2 id="dashboard-title">Welcome to your dashboard!</h2>
+            <h2 id="dashboard-title">Welcome to your budget tracker!</h2>
             <div id="dashboard-content">
                 <p>This is your dashboard.</p>
             </div>
@@ -262,7 +262,7 @@
 
         function showHome() {
             const userName = users[currentUser].name;
-            document.getElementById('dashboard-title').innerHTML = `Welcome to your dashboard, <span class="welcome-user">${userName}</span>!`;
+            document.getElementById('dashboard-title').innerHTML = `Welcome to your budget Tracker , <span class="welcome-user">${userName}</span>!`;
             document.getElementById('dashboard-content').innerHTML = `
             
                 <p style="color: #666; line-height: 1.8; ">Manage your finances effectively with our Money Planner. Track your income, expenses, and view your transaction history all in one place.</p>
@@ -271,7 +271,7 @@
         }
 
         function showBudget() {
-    document.getElementById('dashboard-title').innerText = 'Monthly Expensea Transaction';
+    document.getElementById('dashboard-title').innerText = 'Monthly Expenses Transaction';
 
     document.getElementById('dashboard-content').innerHTML = `
         <form id="expense-form">
@@ -285,7 +285,7 @@
         </form>
 
     
-        <h3 style="margin-top:20px;color:#9aba48; font-zize:15px text-align:left; ">Expenses List</h3>
+        <h3 style="margin-top:20px;color:#9aba48; font-zize:15px; text-align:center; ">-- List of Expenses --</h3>
        <ul id="expense-list" style="text-align:left; margin-top:10px; color:#9aba48 " ></ul>
       
 
@@ -347,7 +347,7 @@
         }
 
       function showHistory() {
-    document.getElementById('dashboard-title').innerText = 'History';
+    document.getElementById('dashboard-title').innerText = 'Previous Transaction';
     const userTransactions = transactions[currentUser] || [];
 
     if (userTransactions.length === 0) {
@@ -381,7 +381,7 @@
                         <td>${record.date}
                         <td>${item.product}</td>
                         <td style="color:#e74c3c;">₱${item.amount.toFixed(2)}</td>
-                         <td><button onclick="deleteHistory(${index})"
+                        <td><button onclick="deleteHistory(${index})"
 style="margin-top:10px;background:#9aba48;padding:5px; border:none; border-radius:6px; color:white; cursor:pointer;">
 Delete Record
 </button></td>
